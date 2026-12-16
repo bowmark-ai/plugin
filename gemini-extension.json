@@ -1,10 +1,10 @@
 {
   "name": "bowmark",
   "version": "5.1.0",
-  "description": "The web as callable functions: search flights across several aggregators, price a part across retailers, and other tasks that only exist behind a live site. The agent reads a typed function library, writes a short script, and Bowmark runs it on the real sites.",
+  "description": "Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit threads and X posts, and compare live flights and hotels.",
   "mcpServers": {
     "bowmark": {
-      "httpUrl": "https://api.bowmark.ai/mcp/gemini-extension"
+      "httpUrl": "https://api.bowmark.ai/mcp/gemini-extension/r/plugin-gemini"
     }
   }
 }

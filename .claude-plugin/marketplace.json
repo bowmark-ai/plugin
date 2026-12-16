@@ -5,14 +5,25 @@
     "name": "Bowmark AI",
     "url": "https://bowmark.ai"
   },
-  "description": "Official Bowmark plugin for Claude Code \u2014 the web as callable functions, skill + hosted MCP in one install.",
+  "description": "Official Bowmark plugin for Claude Code: LinkedIn jobs, Amazon prices, YouTube transcripts, Reddit and X search, flights and hotels.",
   "plugins": [
     {
       "name": "bowmark",
       "source": "./",
-      "description": "The web as callable functions: read a typed library, write a short script, Bowmark runs it on the live sites. Bundles the bowmark skill and auto-wires the hosted MCP server (api.bowmark.ai/mcp).",
+      "description": "Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit threads and X posts, and compare live flights and hotels, all from Claude.",
       "category": "productivity",
-      "keywords": ["mcp", "web-agent", "browser", "automation", "playwright"]
+      "keywords": [
+        "linkedin",
+        "jobs",
+        "amazon",
+        "prices",
+        "youtube",
+        "transcripts",
+        "reddit",
+        "x",
+        "flights",
+        "hotels"
+      ]
     }
   ]
 }

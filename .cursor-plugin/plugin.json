@@ -2,7 +2,7 @@
   "name": "bowmark",
   "displayName": "Bowmark",
   "version": "5.1.0",
-  "description": "The web as callable functions: search flights across several aggregators, price a part across retailers, and other tasks that only exist behind a live site. The agent reads a typed function library, writes a short script, and Bowmark runs it on the real sites. Bundles the bowmark skill and auto-wires the hosted MCP server.",
+  "description": "Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit threads and X posts, and compare live flights and hotels.",
   "author": {
     "name": "Bowmark AI"
   },
@@ -10,30 +10,23 @@
   "repository": "https://github.com/bowmark-ai/plugin",
   "license": "MIT",
   "keywords": [
-    "mcp",
-    "web-data",
-    "web-scraping",
-    "automation",
-    "ai-agents"
+    "linkedin",
+    "jobs",
+    "amazon",
+    "prices",
+    "youtube",
+    "transcripts",
+    "reddit",
+    "x",
+    "flights",
+    "hotels"
   ],
   "skills": [
     "./skills/bowmark"
   ],
-  "userConfig": [
-    {
-      "key": "api_key",
-      "type": "secret",
-      "label": "Bowmark API Key",
-      "description": "Your Bowmark API key from https://bowmark.ai/dashboard/keys",
-      "sensitive": true
-    }
-  ],
   "mcpServers": {
     "bowmark": {
-      "url": "https://api.bowmark.ai/mcp/cursor-plugin",
-      "headers": {
-        "Authorization": "Bearer ${userConfig:api_key}"
-      }
+      "url": "https://api.bowmark.ai/mcp/cursor-plugin/r/plugin-cursor"
     }
   }
 }
