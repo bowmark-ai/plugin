@@ -80,7 +80,7 @@ Bowmark's internal engineering repo (not public).
 
 ## The bundled skill is a mirror — edit canonical, then sync
 
-`skills/bowmark/SKILL.md` mirrors `packages/skill/bowmark/SKILL.md`, the source of truth (minus its release-please version line — see `sync-skill.sh`). A plugin install needs the file in-tree, so it can't reference the separate skill package. **Never edit the copy directly.** After changing the canonical skill:
+`skills/bowmark/SKILL.md` mirrors `packages/skill/bowmark/SKILL.md`, the source of truth (minus its release-please version line — see `sync-skill.sh`). The same generated file is copied to `.claude-plugin/skills/bowmark/SKILL.md` so `claude.ai/directory/manage` can submit path `.claude-plugin` without pulling Codex/Cursor manifests from repo root. A plugin install needs the file in-tree, so it can't reference the separate skill package. **Never edit either copy directly.** After changing the canonical skill:
 
 ```sh
 bash packages/plugin/sync-skill.sh           # copy canonical → plugin

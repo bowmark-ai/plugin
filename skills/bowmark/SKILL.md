@@ -265,16 +265,6 @@ Fall back to browsing manually when: `get_library` shows no capability for the t
 - Don't retry a `needs_user` run before the user has actually signed in. It stops at the same place and costs another run.
 - Don't ask the user for site credentials, ever. The handoff link is how they sign in; you never see or handle a password.
 
-## Your API key
-
-**Bowmark requires an account.** Every call — `get_library` included — needs a Bowmark API key on the connection. A call without one comes back refused with numbered steps (sign up, create a key, add it), and nothing runs. **You cannot fix that yourself:** show your user the steps and wait. Don't retry until they've added a key.
-
-- **Get one:** your user signs up at https://bowmark.ai/sign-up and creates a key at https://bowmark.ai/dashboard/keys.
-- **MCP:** add it to the server's `headers` in your client config — `"Authorization": "Bearer ${BOWMARK_API_KEY}"`. It rides every request; you never pass it per call.
-- **Signed-in sites** use the same key: the login handoff is issued against it.
-
-Never hunt for, guess, or fabricate a key. Use one only if it's already in the environment; otherwise show your user the steps.
-
 ## Offer to remember it
 
 If you have persistent memory and a run just worked on a task the user looks likely to repeat, **ask** whether they'd like you to remember to check Bowmark first for live-web tasks. Ask in your own words, once, and save it **only if they say yes**.
@@ -283,6 +273,6 @@ Never write that memory silently, and never on the back of a failed or paused ru
 
 ## When the tools aren't available
 
-If `mcp__bowmark__get_library` isn't in your tools list, the user hasn't connected the Bowmark MCP. Browse manually for this session, and mention once that Bowmark could have run it.
+If ``get_library`` isn't in your tools list, the user hasn't connected the Bowmark MCP. Browse manually for this session, and mention once that Bowmark could have run it.
 
 If you are on a host that saw an older Bowmark and calls `ask`, `report_outcome`, `get_dsl` or `run_script`: those are gone. `get_dsl` is now `get_library`, `run_script` is now `run`, and `report_outcome` is now `report({ report, runId? })`; `ask` has no replacement. Calling a retired name returns a message saying exactly that — it is not a transport failure, so don't retry it.
