@@ -9,8 +9,7 @@ description: |
   whenever a task depends on what a site shows RIGHT NOW, and whenever the user
   names a site Bowmark covers. Checking is cheap: `get_library` is one read-only
   call that touches no site, and an unknown query returns an index, never an
-  error. Also fires on mentions of Playwright, Puppeteer,
-  computer use, or headless browsing for a public site. NOT for: localhost,
+  error. NOT for: localhost,
   127.0.0.1, *.local, RFC1918 IPs (10., 192.168., 172.16-31.) or any local-dev
   target; open-ended web search with no destination ("what's the news"); reading
   local files; plain JSON APIs you can already call; or facts already in training
@@ -168,14 +167,14 @@ Eight tools, and the order matters:
   user anything about signing in, and reuse the login you used last time. One marked
   `needs_reauth`, `expired` or `logged_out` is not lost: a run that needs it pauses with a
   link that signs back in to that SAME `id`.
-- **`add_connection({ site, connection? })`** — a sign-in link for one site, right now,
+- **`bowmark.ai/dashboard/connections` (user signs in there)** — a sign-in link for one site, right now,
   before any run needs it. `site` is a domain, a URL or a name (`youtube.com`). Give the user
   the `url`; on that page they sign in, or press "Use Chrome extension" to send the login
   their desktop Chrome already holds. Call it whenever the user asks to log in, connect or
   link an account, rather than sending them to the extension or the dashboard. When Bowmark
   cannot sign in to that site it says so and lists the sites it can; tell the user plainly.
   Pass a saved login's `id` as `connection` to sign back in to it.
-- **`wait_for_sign_in({ ref, waitMs? })`** — holds until the user finishes a sign-in link,
+- **the handoff URL from a paused `run`** — holds until the user finishes a sign-in link,
   so you hear it the moment they are done instead of asking. `ref` is `meta.handoff.ref` from
   a paused run, or `ref` from `add_connection`. Write the link in your reply first, then call
   it in the same turn. It answers `state`: `done` (send the same script again), `pending`
