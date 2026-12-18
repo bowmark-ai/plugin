@@ -80,7 +80,7 @@ Bowmark's internal engineering repo (not public).
 
 ## The bundled skill is a mirror — edit canonical, then sync
 
-`skills/bowmark/SKILL.md` mirrors `packages/skill/bowmark/SKILL.md`, the source of truth (minus its release-please version line — see `sync-skill.sh`). `.claude-plugin/plugin.json` lists `./skills/bowmark` (paths are relative to `.claude-plugin/`, so installs copy `skills/` into that folder on `main`). Claude's directory portal instead expects repo-root `skills/`; the public mirror's `directory` branch (`build-directory-branch.sh`) flattens `.claude-plugin` manifests to the branch root and drops Codex/Cursor files so unverified org scans pass. A plugin install needs the file in-tree, so it can't reference the separate skill package. **Never edit the bundled copy directly.** After changing the canonical skill:
+`skills/bowmark/SKILL.md` mirrors `packages/skill/bowmark/SKILL.md`, the source of truth (minus its release-please version line — see `sync-skill.sh`). `.claude-plugin/plugin.json` lists `./skills/bowmark` (paths are relative to `.claude-plugin/`, so installs copy `skills/` into that folder on `main`). Claude's directory portal instead expects repo-root `skills/`; the public mirror's `directory` branch (`build-directory-branch.sh`) ships the standard layout (`.claude-plugin/plugin.json` alone under `.claude-plugin/`, skill at repo-root `skills/`, icon at root; the portal refuses any other file under `.claude-plugin`) and drops Codex/Cursor files so unverified org scans pass. A plugin install needs the file in-tree, so it can't reference the separate skill package. **Never edit the bundled copy directly.** After changing the canonical skill:
 
 ```sh
 bash packages/plugin/sync-skill.sh           # copy canonical → plugin
