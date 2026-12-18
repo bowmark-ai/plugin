@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "bowmark": {
-      "serverUrl": "https://api.bowmark.ai/mcp/antigravity-plugin/r/plugin-antigravity"
+      "serverUrl": "https://api.bowmark.ai/mcp/antigravity-plugin"
     }
   }
 }

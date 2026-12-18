@@ -1,15 +1,15 @@
 # bowmark plugin
 
-Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit
-threads and X posts, and compare live flights and hotels. Install the plugin, sign in to Bowmark
-when your agent asks, then try:
+Bowmark checks what websites show right now. Compare prices and fares, check stock and
+availability, get shipping rates and quotes, and combine results from several sites in one
+answer. Install the plugin, sign in to Bowmark when Claude asks, then try:
 
-> Find senior product design jobs in Vancouver on LinkedIn and summarize the five strongest fits.
+> Compare USPS and UPS prices to ship a 3 lb box from ZIP 94103 to ZIP 10001.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=bowmark&config=eyJ1cmwiOiJodHRwczovL2FwaS5ib3dtYXJrLmFpL21jcC9iYWRnZS1jdXJzb3IifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Bowmark-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=bowmark&config=%7B%22name%22%3A%22bowmark%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.bowmark.ai%2Fmcp%2Fbadge-vscode%22%7D)
 
-[![MCP](https://img.shields.io/badge/MCP-server-000000?style=flat-square)](https://api.bowmark.ai/mcp/r/readme-plugin)
+[![MCP](https://img.shields.io/badge/MCP-server-000000?style=flat-square)](https://api.bowmark.ai/mcp)
 [![npm](https://img.shields.io/npm/v/%40bowmark%2Fmcp?style=flat-square&label=%40bowmark%2Fmcp)](https://www.npmjs.com/package/@bowmark/mcp)
 [![PyPI](https://img.shields.io/pypi/v/bowmark-mcp?style=flat-square)](https://pypi.org/project/bowmark-mcp/)
 [![License](https://img.shields.io/badge/license-MIT-A3E635?style=flat-square)](https://opensource.org/licenses/MIT)
