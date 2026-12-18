@@ -5,12 +5,12 @@
     "url": "https://bowmark.ai"
   },
   "metadata": {
-    "description": "Official Bowmark plugin: current prices, fares, stock, shipping rates and quotes."
+    "description": "Official Bowmark plugin: LinkedIn jobs, Amazon prices, YouTube transcripts, social search, flights and hotels."
   },
   "plugins": [
     {
       "name": "bowmark",
-      "description": "Check current prices, fares, stock, availability, shipping rates and quotes across live websites. Bowmark returns typed results for comparisons and other tasks that depend on what a site shows now.",
+      "description": "Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit threads and X posts, and compare live flights and hotels.",
       "source": "./"
     }
   ]
