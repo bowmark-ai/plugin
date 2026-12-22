@@ -10,7 +10,7 @@
     {
       "name": "bowmark",
       "source": "./",
-      "description": "Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit threads and X posts, and compare live flights and hotels, all from Claude.",
+      "description": "Get live prices and availability from real websites in Claude: compare flights, hotels and products with results that are current, not remembered.",
       "category": "productivity",
       "keywords": [
         "linkedin",
