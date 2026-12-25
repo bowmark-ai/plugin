@@ -1,6 +1,6 @@
 {
   "name": "bowmark",
-  "version": "5.3.1",
+  "version": "5.4.0",
   "description": "Find LinkedIn jobs and profiles, compare Amazon prices, get YouTube transcripts, search Reddit threads and X posts, and compare live flights and hotels.",
   "mcpServers": {
     "bowmark": {
